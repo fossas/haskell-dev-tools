@@ -37,6 +37,11 @@ fossas/fossa-cli repo.
 
 ## Changelog
 
+### GHC 9.10.3
+
+- GHC is now version 9.10.3 (base image: fossa/haskell-static-alpine:ghc-9.10.3)
+- cabal-install stays at 3.12.1.0
+
 ### GHC 9.8.4
 
 - GHC is now version 9.8.4
