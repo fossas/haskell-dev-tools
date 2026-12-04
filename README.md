@@ -17,7 +17,8 @@ repo is released warranty-free into the public domain, under
 
 The image is published as `ghcr.io/fossas/haskell-dev-tools:{version}`, where
 `version` is the GHC compiler version we target.
-See the [package page](https://ghcr.io/fossas/haskell-dev-tools) for more details.
+See the [package page](https://ghcr.io/fossas/haskell-dev-tools) for more
+details.
 
 ## Updating the container
 
@@ -36,6 +37,11 @@ Once it's published, you can immediately use it in the CI at the
 fossas/fossa-cli repo.
 
 ## Changelog
+
+### GHC 9.10.3
+
+- GHC is now version 9.10.3 (base image: fossa/haskell-static-alpine:ghc-9.10.3)
+- cabal-install stays at 3.12.1.0
 
 ### GHC 9.8.4
 
@@ -56,8 +62,11 @@ fossas/fossa-cli repo.
 ### GHC 9.4.7
 
 - cabal-install is now version 3.10
-- **Breaking:** `prune-juice` has been removed. It is [deprecated](https://github.com/dfithian/prune-juice#readme).
-  Users of this image should use `-Wunused-packages` [instead](https://downloads.haskell.org/~ghc/9.4.7/docs/users_guide/using-warnings.html?highlight=wunused%20packages#ghc-flag--Wunused-packages).
+- **Breaking:** `prune-juice` has been removed. It is
+  [deprecated](https://github.com/dfithian/prune-juice#readme).
+  Users of this image should use `-Wunused-packages`
+  [instead](https://downloads.haskell.org/~ghc/9.4.7/docs/users_guide/using-warnings.html?highlight=wunused%20packages#ghc-flag--Wunused-packages).
 - **Breaking** `packdeps` has been removed.
   It has not had any updates since [2021](https://github.com/snoyberg/packdeps),
-  requires building with GHC 8, and `cabal` now offers [similar functionality](https://cabal.readthedocs.io/en/stable/cabal-package.html#listing-outdated-dependency-version-bounds).
+  requires building with GHC 8, and `cabal` now offers [similar
+  functionality](https://cabal.readthedocs.io/en/stable/cabal-package.html#listing-outdated-dependency-version-bounds).
