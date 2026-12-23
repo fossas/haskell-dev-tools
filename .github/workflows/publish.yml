@@ -40,7 +40,7 @@ jobs:
     - name: Build and push image
       uses: docker/build-push-action@v6
       with:
-        tags: 'ghcr.io/fossas/haskell-dev-tools:9.8.4'
+        tags: 'ghcr.io/fossas/haskell-dev-tools:9.10.3'
         push: true
         context: ./src
         cache-from: type=local,src=/tmp/.buildx-cache
